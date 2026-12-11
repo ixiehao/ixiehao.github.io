@@ -1,6 +1,6 @@
 # Project icons and screenshots
 
-These are existing official project icons, copied without visual changes. They identify the linked projects; they are not Tabler interface icons.
+The homepage uses 88 × 88 lossless WebP exports of the official PNG icons (44 CSS px at 2×). Original PNG files remain available for external links. The Video Locator SVG is unchanged. They identify the linked projects; they are not Tabler interface icons.
 
 | Local asset | Official source | License |
 | --- | --- | --- |
