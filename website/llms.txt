@@ -1,6 +1,6 @@
 # iXiehao
 
-> Free, open-source Mac apps by iXiehao for browsing images, converting videos, creating storyboards and animations, and working with NTFS drives.
+> Independent Mac apps by iXiehao for learning Japanese, searching video, working with media and drives, plus an open-source app directory and multilingual datasets.
 
 ## Pages
 
@@ -8,7 +8,10 @@
 
 ## Projects
 
-- [MacBetter](https://ixiehao.github.io/MacBetter/llms.txt): Free and open-source macOS app directory; English, Simplified Chinese and Japanese.
+- [Yomigoyomi](https://ixiehao.github.io/Yomigoyomi/): Japanese reading, listening and vocabulary practice on macOS.
+- [Video Locator](https://ixiehao.github.io/VideoLocator/): Search indexed video footage and jump to matching frames on your Mac.
+- [Chengwen](https://github.com/ixiehao/chengwen): Music search and offline collection for macOS.
+- [MacBetter](https://ixiehao.github.io/MacBetter/llms.txt): Free and open-source macOS app directory and desktop app.
 - [LumaView](https://ixiehao.github.io/LumaView/llms.txt): Native macOS image and PDF viewer.
 - [MP4Flow](https://ixiehao.github.io/MP4Flow/llms.txt): Local MP4 conversion and lightweight video editing.
 - [ShotMap](https://ixiehao.github.io/ShotMap/llms.txt): Local video-to-storyboard sheets.

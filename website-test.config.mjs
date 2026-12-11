@@ -1,5 +1,3 @@
-import { readFileSync, readdirSync } from 'node:fs';
-
 const languages = ['en'];
 export default {
   ...{
@@ -8,16 +6,19 @@ export default {
   "directory": "website",
   "build": null,
   "breakpoints": [
-    420,
+    440,
     720,
     1050
   ],
-  "cards": ".app-card,.data-item",
+  "cards": ".app-card,.data-card",
   "uniform": [
     ".app-card"
   ],
   "notFound": true
 },
-  grids: [{"selector": ".app-grid", "columns": [[720, 1], [1050, 2], [10000, 3]]}],
+  grids: [
+    { selector: '.app-grid', columns: [[720, 1], [1050, 2], [10000, 3]] },
+    { selector: '.data-grid', columns: [[720, 1], [10000, 2]] },
+  ],
   languages
 };

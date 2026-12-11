@@ -4,7 +4,7 @@
 
 ## Layout
 
-- `website/index.html` — personal introduction, application and data-project cards.
+- `website/index.html` — personal introduction, Mac apps and datasets.
 - `website/styles.css` — layout, typography, color and responsive behavior.
 - `website/404.html` — missing-page handling.
 - `website/assets/` — brand marks, project icons and other site assets.
@@ -16,7 +16,7 @@ The site is dependency-free; no npm installation or framework build is needed.
 
 Verify project names, descriptions, system requirements and download destinations against their own maintained repositories. Do not make the number of projects part of permanent copy. Keep privacy and performance claims factual.
 
-The English homepage covers the released Mac apps, MacBetter, and the vehicle-name datasets. List public releases and keep system, architecture, language, and dependency details specific to each app.
+The English homepage presents Mac apps, including MacBetter, and the vehicle-name datasets. List public releases and keep system, architecture, language, and dependency details specific to each app. The public section anchors are `#apps`, `#macbetter`, and `#data`.
 
 Download actions use each project's `releases/latest` URL. Website actions go to the English page where available. Keep project icons in sync with their official sites, use appropriately sized existing exports, and record sources in [project asset notes](../website/assets/PROJECT-ASSETS.md). The stylesheet query parameter is the first 12 characters of its SHA-256 digest; update the homepage and 404 page together after CSS changes.
 

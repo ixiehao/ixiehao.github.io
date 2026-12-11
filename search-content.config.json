@@ -18,9 +18,24 @@
   ],
   "projects": [
     {
+      "name": "Yomigoyomi",
+      "url": "https://ixiehao.github.io/Yomigoyomi/",
+      "description": "Japanese reading, listening and vocabulary practice on macOS."
+    },
+    {
+      "name": "Video Locator",
+      "url": "https://ixiehao.github.io/VideoLocator/",
+      "description": "Search indexed video footage and jump to matching frames on your Mac."
+    },
+    {
+      "name": "Chengwen",
+      "url": "https://github.com/ixiehao/chengwen",
+      "description": "Music search and offline collection for macOS."
+    },
+    {
       "name": "MacBetter",
       "url": "https://ixiehao.github.io/MacBetter/llms.txt",
-      "description": "Free and open-source macOS app directory; English, Simplified Chinese and Japanese."
+      "description": "Free and open-source macOS app directory and desktop app."
     },
     {
       "name": "LumaView",

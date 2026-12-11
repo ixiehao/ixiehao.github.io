@@ -1,177 +1,123 @@
-# iXiehao — Free, open-source Mac apps
+# iXiehao — Independent Mac apps and open projects
 
-> Free, open-source Mac apps by iXiehao for browsing images, converting videos, creating storyboards and animations, and working with NTFS drives.
+> Independent Mac apps by iXiehao for learning Japanese, searching video, working with media and drives, plus an open-source app directory and multilingual datasets.
 
 <https://ixiehao.github.io/>
 
-iXiehao / Independent developer
+Independent software by iXiehao
 
 ## Useful tools. Made for Mac.
 
-I build free, open-source Mac apps for images, video, and external drives. Browse photos, convert media, make storyboards or animations, and work with NTFS drives.
+I build apps to read Japanese, find moments in video, and make everyday work on a Mac easier.
 
-[Find an app](https://ixiehao.github.io/#apps) [GitHub](https://github.com/ixiehao)
+ [Explore apps](https://ixiehao.github.io/#apps)
 
-- **Open source.** Free, with code on GitHub.
+### Mac apps
 
-- **For Mac.** Apple silicon and Intel options.
+Japanese reading
 
-- **Local.** Your files stay on your Mac.
+#### Yomigoyomi 読みごよみ
 
-- **Multilingual.** Language options vary by app.
+Read with furigana, listen to each sentence, and save words with the context you found them in.
 
-Featured macOS apps
+macOS 14+ · Apple silicon and Intel
 
- [**ShotMap** See a video in one image](https://ixiehao.github.io/ShotMap/) [**LumaView** Browse images and PDFs](https://ixiehao.github.io/LumaView/en/) [**MP4Flow** Convert and edit videos](https://ixiehao.github.io/MP4Flow/en/) [**Any2WebP** Convert images and make animations](https://ixiehao.github.io/Any2WebP/) [**ezNTFS** Read and write NTFS drives](https://ixiehao.github.io/ezNTFS/)
+[Download](https://github.com/ixiehao/Yomigoyomi/releases/latest) [Website](https://ixiehao.github.io/Yomigoyomi/) [Source](https://github.com/ixiehao/Yomigoyomi)
 
-Free · Open source · No account required
+Local video search
 
-macOS apps
+#### Video Locator
 
-### Pick the tool for the job.
+Describe a scene to find it in footage you've indexed on your Mac. Jump to a match or tag frames by hand.
 
-Browse photos, convert videos and images, create animations, or use a Windows-formatted drive on your Mac.
+macOS 14+ · Apple silicon · Visual search requires setup
 
-Video storyboard
-
-#### ShotMap
-
-Find the right video without playing every file.
-
-Turn key moments into a single storyboard image. Let Smart Select get you started, then keep or replace any frame on the timeline.
-
-- Batch processing
-
-- Manual frame editor
-
-- PNG / JPG export
-
-macOS 13+ · Apple silicon & Intel
-
-[Download](https://github.com/ixiehao/ShotMap/releases/latest) [Website](https://ixiehao.github.io/ShotMap/) [Source](https://github.com/ixiehao/ShotMap)
+[Download](https://github.com/ixiehao/VideoLocator/releases/latest) [Website](https://ixiehao.github.io/VideoLocator/) [Source](https://github.com/ixiehao/VideoLocator)
 
 Image viewer
 
 #### LumaView
 
-Open an image. Browse the whole folder.
+Browse an entire folder, inspect EXIF data, and read PDFs without importing your files.
 
-Move between images, zoom into details, check EXIF, or read a PDF. No importing files or building a photo library.
-
-- Folder browsing
-
-- EXIF details
-
-- RAW & PDF preview
-
-macOS 12+ · Apple silicon & Intel
+macOS 12+ · Apple silicon and Intel
 
 [Download](https://github.com/ixiehao/LumaView/releases/latest) [Website](https://ixiehao.github.io/LumaView/en/) [Source](https://github.com/ixiehao/LumaView)
 
-Video converter
+Video storyboards
+
+#### ShotMap
+
+See a whole video in one image. Pick frames automatically or refine the storyboard yourself.
+
+macOS 13+ · Apple silicon and Intel
+
+[Download](https://github.com/ixiehao/ShotMap/releases/latest) [Website](https://ixiehao.github.io/ShotMap/) [Source](https://github.com/ixiehao/ShotMap)
+
+Video conversion
 
 #### MP4Flow
 
-Convert videos to MP4. Keep the parts you need.
+Convert videos to MP4, trim and crop clips, or merge them in a batch.
 
-Convert a batch, trim a clip, crop the frame, rotate, or merge videos. Install FFmpeg and ffprobe separately before your first conversion.
-
-- Batch conversion
-
-- Trim · crop · rotate
-
-- Merge clips
-
-macOS 13+ · Apple silicon & Intel
+macOS 13+ · Requires FFmpeg and ffprobe
 
 [Download](https://github.com/ixiehao/MP4Flow/releases/latest) [Website](https://ixiehao.github.io/MP4Flow/en/) [Source](https://github.com/ixiehao/MP4Flow)
 
-Image converter
+Image conversion
 
 #### Any2WebP
 
-Convert images and build animations.
+Compress images and make WebP or GIF animations from pictures or video clips.
 
-Convert and compress images and animations. Combine still images, trim a video, or edit frames before exporting to WebP or GIF.
-
-- WebP / GIF export
-
-- Batch compression
-
-- Frame editor
-
-macOS 26+ · Apple silicon · FFmpeg and ffprobe for video
+macOS 26+ · Apple silicon · FFmpeg for video
 
 [Download](https://github.com/ixiehao/Any2WebP/releases/latest) [Website](https://ixiehao.github.io/Any2WebP/) [Source](https://github.com/ixiehao/Any2WebP)
 
-NTFS drive utility
+Drive utility
 
 #### ezNTFS
 
-Read and write NTFS drives on your Mac.
+Write to external NTFS drives, verify important copies, and safely eject the drive.
 
-Mount external NTFS drives with NTFS-3G and macFUSE. Verify file copies with SHA-256 and safely eject drives from the menu bar.
-
-- Read-write mounting
-
-- Verified copying
-
-- Safe eject
-
-macOS 14+ · Apple silicon · Requires macFUSE
+Apple silicon and Intel · Requires macFUSE
 
 [Download](https://github.com/ixiehao/ezNTFS/releases/latest) [Website](https://ixiehao.github.io/ezNTFS/) [Source](https://github.com/ixiehao/ezNTFS)
 
-All apps include English, 简体中文, and 日本語. ShotMap, LumaView, and MP4Flow also include Français, Русский, Español, and 한국어.
+Music collection
 
-Mac app directory
+#### 澄闻 Chengwen
 
-### MacBetter
+Search supported music services and save available tracks as MP3, FLAC, or other formats for offline listening.
 
-Find a free, open-source app for your next task.
+macOS 12+ · Requires FFmpeg and ffprobe
 
-A curated directory with short descriptions, official links, licenses, and important requirements. Browse by category and go straight to the project.
+[Download](https://github.com/ixiehao/chengwen/releases/latest) [GitHub](https://github.com/ixiehao/chengwen)
 
-[Explore MacBetter](https://ixiehao.github.io/MacBetter/) [Source](https://github.com/ixiehao/MacBetter)
+Open-source app directory
 
-Open data
+#### MacBetter
 
-### Vehicle names, across languages.
+Discover free, open-source Mac apps. Browse offline, find installed apps, and check for updates.
 
-Look up car and motorcycle names, translations, and regional aliases in English, Simplified Chinese, Traditional Chinese, and Japanese.
+macOS 14+ · Apple silicon and Intel
 
-Reference dataset
+[Download](https://ixiehao.github.io/MacBetter/#desktop) [Website](https://ixiehao.github.io/MacBetter/) [Source](https://github.com/ixiehao/MacBetter)
+
+### Open data
+
+Find brand names, models, terminology, and regional aliases in English, Simplified Chinese, Traditional Chinese, and Japanese.
 
 #### VehicleName
 
-Car brands, models, terminology, and names used in different markets.
+Car brands, models, and terminology.
 
-**3,030**  models ·  **164**  brands
-EN · 简体中文 · 繁體中文 · 日本語
-
-[Explore](https://ixiehao.github.io/VehicleName/)[GitHub](https://github.com/ixiehao/VehicleName)
-
-Reference dataset
+[Search car names](https://ixiehao.github.io/VehicleName/) [Source](https://github.com/ixiehao/VehicleName)
 
 #### MotorcycleName
 
-Motorcycle brands, models, classes, and names used in different markets.
+Motorcycle brands, models, and classes.
 
-**1,592**  models ·  **90**  brands
-EN · 简体中文 · 繁體中文 · 日本語
+[Search motorcycle names](https://ixiehao.github.io/MotorcycleName/) [Source](https://github.com/ixiehao/MotorcycleName)
 
-[Explore](https://ixiehao.github.io/MotorcycleName/)[GitHub](https://github.com/ixiehao/MotorcycleName)
-
-Open source, in public
-
-### Have a question or an idea?
-
-Find the code, report a bug, or suggest an improvement in each project’s GitHub repository.
-
- [Explore the projects on GitHub](https://github.com/ixiehao)
-
-[iXiehao](https://ixiehao.github.io/#top)
-
-Independent developer · Open-source builder
-
- [GitHub](https://github.com/ixiehao)
+[iXiehao](https://ixiehao.github.io/#top) [GitHub profile](https://github.com/ixiehao)
