@@ -28,9 +28,9 @@ Local video search
 
 #### Video Locator
 
-Describe a scene to find it in footage you've indexed on your Mac. Jump to a match or tag frames by hand.
+Search your local video library by tag or scene description, then jump to the matching moment.
 
-macOS 14+ · Apple silicon · Visual search requires setup
+macOS 14+ · Apple silicon and Intel · Visual search on Apple silicon
 
 [Download](https://github.com/ixiehao/VideoLocator/releases/latest) [Website](https://ixiehao.github.io/VideoLocator/) [Source](https://github.com/ixiehao/VideoLocator)
 
@@ -48,7 +48,7 @@ Video storyboards
 
 #### ShotMap
 
-See a whole video in one image. Pick frames automatically or refine the storyboard yourself.
+Find the right video at a glance. Choose highlight frames and save a storyboard for each clip, with optional timecodes.
 
 macOS 13+ · Apple silicon and Intel
 

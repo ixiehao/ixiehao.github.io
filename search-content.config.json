@@ -25,7 +25,7 @@
     {
       "name": "Video Locator",
       "url": "https://ixiehao.github.io/VideoLocator/",
-      "description": "Search indexed video footage and jump to matching frames on your Mac."
+      "description": "Find videos by tag or scene description and jump to the matching moment."
     },
     {
       "name": "Chengwen",
@@ -50,7 +50,7 @@
     {
       "name": "ShotMap",
       "url": "https://ixiehao.github.io/ShotMap/llms.txt",
-      "description": "Local video-to-storyboard sheets."
+      "description": "Find the right video at a glance with storyboards of selected highlight frames."
     },
     {
       "name": "Any2WebP",

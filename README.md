@@ -9,8 +9,8 @@ This is a dependency-free static site, published with GitHub Pages at <https://i
 | Project | What it does | Get it |
 | --- | --- | --- |
 | [Yomigoyomi](https://ixiehao.github.io/Yomigoyomi/) | Read Japanese with furigana, listen, and save vocabulary in context. macOS 14+. | [Latest release](https://github.com/ixiehao/Yomigoyomi/releases/latest) |
-| [Video Locator](https://ixiehao.github.io/VideoLocator/) | Search indexed local footage, jump to matching frames, and tag video moments. macOS 14+ on Apple silicon. | [Latest release](https://github.com/ixiehao/VideoLocator/releases/latest) |
-| [ShotMap](https://ixiehao.github.io/ShotMap/) | Turn a video's key moments into a storyboard image; refine frames on a visual timeline. macOS 13+. | [Latest release](https://github.com/ixiehao/ShotMap/releases/latest) |
+| [Video Locator](https://ixiehao.github.io/VideoLocator/) | Find videos by tag or scene description and jump to the matching moment. macOS 14+ on Apple silicon and Intel. Visual search requires Apple silicon. | [Latest release](https://github.com/ixiehao/VideoLocator/releases/latest) |
+| [ShotMap](https://ixiehao.github.io/ShotMap/) | Find the right video by scanning storyboards of selected highlight frames, with optional filenames and timecodes. macOS 13+. | [Latest release](https://github.com/ixiehao/ShotMap/releases/latest) |
 | [LumaView](https://ixiehao.github.io/LumaView/en/) | Browse image folders, inspect EXIF, and read PDFs without importing a library. macOS 12+. | [Latest release](https://github.com/ixiehao/LumaView/releases/latest) |
 | [MP4Flow](https://ixiehao.github.io/MP4Flow/en/) | Convert, trim, crop, rotate, and merge videos. macOS 13+; requires FFmpeg and ffprobe installed separately. | [Latest release](https://github.com/ixiehao/MP4Flow/releases/latest) |
 | [Any2WebP](https://ixiehao.github.io/Any2WebP/) | Convert and compress images or create WebP and GIF animations. macOS 26+ on Apple silicon. Video conversion requires FFmpeg and ffprobe. | [Latest release](https://github.com/ixiehao/Any2WebP/releases/latest) |
