@@ -14,6 +14,30 @@ I build apps to read Japanese, find moments in video, and make everyday work on 
 
 ### Mac apps
 
+Local video search
+
+#### Video Locator
+
+![Video Locator finds local videos by tag or scene and jumps to the matching moment.](https://ixiehao.github.io/assets/projects/video-locator-overview-600.webp)
+
+Search your local video library by tag or scene description, then jump to the matching moment.
+
+macOS 14+ · Apple silicon and Intel · Visual search on Apple silicon
+
+[Download](https://github.com/ixiehao/VideoLocator/releases/latest) [Website](https://ixiehao.github.io/VideoLocator/) [Source](https://github.com/ixiehao/VideoLocator)
+
+Video storyboards
+
+#### ShotMap
+
+![ShotMap combines selected highlight frames into a contact sheet with timecodes.](https://ixiehao.github.io/assets/projects/shotmap-overview-600.webp)
+
+Find the right video at a glance. Choose highlight frames and save a storyboard for each clip, with optional timecodes.
+
+macOS 13+ · Apple silicon and Intel
+
+[Download](https://github.com/ixiehao/ShotMap/releases/latest) [Website](https://ixiehao.github.io/ShotMap/) [Source](https://github.com/ixiehao/ShotMap)
+
 Japanese reading
 
 #### Yomigoyomi 読みごよみ
@@ -24,16 +48,6 @@ macOS 14+ · Apple silicon and Intel
 
 [Download](https://github.com/ixiehao/Yomigoyomi/releases/latest) [Website](https://ixiehao.github.io/Yomigoyomi/) [Source](https://github.com/ixiehao/Yomigoyomi)
 
-Local video search
-
-#### Video Locator
-
-Search your local video library by tag or scene description, then jump to the matching moment.
-
-macOS 14+ · Apple silicon and Intel · Visual search on Apple silicon
-
-[Download](https://github.com/ixiehao/VideoLocator/releases/latest) [Website](https://ixiehao.github.io/VideoLocator/) [Source](https://github.com/ixiehao/VideoLocator)
-
 Image viewer
 
 #### LumaView
@@ -43,16 +57,6 @@ Browse an entire folder, inspect EXIF data, and read PDFs without importing your
 macOS 12+ · Apple silicon and Intel
 
 [Download](https://github.com/ixiehao/LumaView/releases/latest) [Website](https://ixiehao.github.io/LumaView/en/) [Source](https://github.com/ixiehao/LumaView)
-
-Video storyboards
-
-#### ShotMap
-
-Find the right video at a glance. Choose highlight frames and save a storyboard for each clip, with optional timecodes.
-
-macOS 13+ · Apple silicon and Intel
-
-[Download](https://github.com/ixiehao/ShotMap/releases/latest) [Website](https://ixiehao.github.io/ShotMap/) [Source](https://github.com/ixiehao/ShotMap)
 
 Video conversion
 
