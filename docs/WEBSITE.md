@@ -25,7 +25,9 @@ Open <http://127.0.0.1:8000/>. Use HTTP rather than opening files directly, espe
 
 Run `git diff --check` and inspect the changed HTML and CSS.
 
-Check images, favicon, navigation, official download destinations, desktop and narrow layouts, keyboard focus, the custom 404 page. The two video-discovery apps share a two-column overview at the top of the Mac apps section. Its responsive 600, 720 and 1200 px lossless WebP images derive from the projects’ official English share cards; the small images load lazily, and the full-size versions serve high-density displays. Check canonical and share URLs, robots and sitemap where present. A path-only migration should preserve site content.
+Check images, favicon, navigation, official download destinations, desktop and narrow layouts, keyboard focus, the custom 404 page. The nine Mac apps are grouped into video discovery, media tools, and everyday Mac apps. Each uses a 1200 × 630 English feature card with responsive 600, 720 and 1200 px lossless WebP variants. The video-discovery cards reuse the official share images; the other seven use official project icons and published app demos. The images load lazily and the full-size variants serve high-density displays. The GitHub profile reuses the public 720 px variants.
+
+Feature-card media: LumaView uses the [credited public-domain and CC0 artwork](https://ixiehao.github.io/LumaView/THIRD-PARTY-NOTICES.md); MP4Flow uses edited screenshots of *Tears of Steel* © Blender Foundation ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), [media credits](https://github.com/ixiehao/MP4Flow/blob/main/docs/MEDIA-CREDITS.md)); Chengwen uses its published synthetic-data screenshot. MacBetter shows its public English directory. Check canonical and share URLs, robots and sitemap where present. A path-only migration should preserve site content.
 
 ## Automated responsive checks
 
