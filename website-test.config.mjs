@@ -17,6 +17,7 @@ export default {
   "notFound": true
 },
   grids: [
+    { selector: '.app-showcase-grid', columns: [[720, 1], [10000, 2]] },
     { selector: '.app-grid', columns: [[720, 1], [1050, 2], [10000, 3]] },
     { selector: '.data-grid', columns: [[720, 1], [10000, 2]] },
   ],

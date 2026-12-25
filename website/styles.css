@@ -117,8 +117,10 @@ nav a:hover, .site-footer a:hover { text-decoration: underline; }
 .portfolio-section { margin-bottom: clamp(2.75rem, 5.6vw, 5rem); }
 .section-heading { border-top: 1px solid var(--rule); padding: 1rem 0 1.25rem; }
 .section-heading h2 { font-size: clamp(2rem, 3.45vw, 3rem); }
-.data-grid, .app-grid { display: grid; gap: clamp(.85rem, 1.7vw, 1.35rem); }
-.data-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.data-grid, .app-grid, .app-showcase-grid { display: grid; gap: clamp(.85rem, 1.7vw, 1.35rem); }
+.data-grid, .app-showcase-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.app-showcase-grid { margin-bottom: clamp(.85rem, 1.7vw, 1.35rem); }
+.project-visual { width: 100%; height: auto; margin-bottom: .85rem; border-radius: 10px; }
 .app-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
 .app-card, .data-card {
@@ -166,7 +168,7 @@ nav a:hover, .site-footer a:hover { text-decoration: underline; }
   .app-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 720px) {
-  .hero, .app-grid, .data-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero, .app-grid, .app-showcase-grid, .data-grid { grid-template-columns: minmax(0, 1fr); }
   .hero { gap: 1.15rem; }
   .hero-summary p { margin-bottom: .85rem; }
 }

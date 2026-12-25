@@ -25,7 +25,7 @@ Open <http://127.0.0.1:8000/>. Use HTTP rather than opening files directly, espe
 
 Run `git diff --check` and inspect the changed HTML and CSS.
 
-Check images, favicon, navigation, official download destinations, desktop and narrow layouts, keyboard focus, the custom 404 page. Check canonical and share URLs, robots and sitemap where present. A path-only migration should preserve site content.
+Check images, favicon, navigation, official download destinations, desktop and narrow layouts, keyboard focus, the custom 404 page. The two video-discovery apps share a two-column overview at the top of the Mac apps section. Its responsive 600, 720 and 1200 px lossless WebP images derive from the projects’ official English share cards; the small images load lazily, and the full-size versions serve high-density displays. Check canonical and share URLs, robots and sitemap where present. A path-only migration should preserve site content.
 
 ## Automated responsive checks
 
