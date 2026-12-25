@@ -33,7 +33,7 @@
     <title>iXiehao — Independent Mac apps and open projects</title>
     <link rel="icon" href="assets/brand/io-favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="assets/brand/io-logo.png" />
-    <link rel="stylesheet" href="styles.css?v=ba199cd5f8a7" />
+    <link rel="stylesheet" href="styles.css?v=1b5b76ab830b" />
   </head>
   <body id="top">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -66,127 +66,139 @@
 
         <section class="portfolio-section" id="apps" aria-labelledby="apps-title">
           <div class="section-heading"><h2 id="apps-title">Mac apps</h2></div>
-          <div class="app-showcase-grid">
-          <article class="app-card">
-            <div class="app-heading">
-              <img src="assets/projects/video-locator-icon.svg" width="512" height="512" alt="" loading="lazy" decoding="async" />
-              <div><p class="project-type">Local video search</p><h3>Video Locator</h3></div>
-            </div>
-            <img class="project-visual" src="assets/projects/video-locator-overview-600.webp" srcset="assets/projects/video-locator-overview-600.webp 600w, assets/projects/video-locator-overview-720.webp 720w, assets/projects/video-locator-overview-1200.webp 1200w" sizes="(max-width: 720px) calc(100vw - 64px), (max-width: 1300px) calc(50vw - 70px), 540px" width="1200" height="630" loading="lazy" decoding="async" alt="Video Locator finds local videos by tag or scene and jumps to the matching moment." />
-            <p>Search your local video library by tag or scene description, then jump to the matching moment.</p>
-            <p class="requirements">macOS 14+ · Apple silicon and Intel · Visual search on Apple silicon</p>
-            <div class="project-links">
-              <a href="https://github.com/ixiehao/VideoLocator/releases/latest" aria-label="Download Video Locator">Download</a>
-              <a href="https://ixiehao.github.io/VideoLocator/" aria-label="Video Locator website">Website</a>
-              <a href="https://github.com/ixiehao/VideoLocator" aria-label="Video Locator source on GitHub">Source</a>
-            </div>
-          </article>
-          <article class="app-card">
-            <div class="app-heading">
-              <img src="assets/projects/shotmap-app-icon-88.webp" width="88" height="88" alt="" loading="lazy" decoding="async" />
-              <div><p class="project-type">Video storyboards</p><h3>ShotMap</h3></div>
-            </div>
-            <img class="project-visual" src="assets/projects/shotmap-overview-600.webp" srcset="assets/projects/shotmap-overview-600.webp 600w, assets/projects/shotmap-overview-720.webp 720w, assets/projects/shotmap-overview-1200.webp 1200w" sizes="(max-width: 720px) calc(100vw - 64px), (max-width: 1300px) calc(50vw - 70px), 540px" width="1200" height="630" loading="lazy" decoding="async" alt="ShotMap combines selected highlight frames into a contact sheet with timecodes." />
-            <p>Find the right video at a glance. Choose highlight frames and save a storyboard for each clip, with optional timecodes.</p>
-            <p class="requirements">macOS 13+ · Apple silicon and Intel</p>
-            <div class="project-links">
-              <a href="https://github.com/ixiehao/ShotMap/releases/latest" aria-label="Download ShotMap">Download</a>
-              <a href="https://ixiehao.github.io/ShotMap/" aria-label="ShotMap website">Website</a>
-              <a href="https://github.com/ixiehao/ShotMap" aria-label="ShotMap source on GitHub">Source</a>
-            </div>
-          </article>
+          <h3 class="app-group-heading" id="video-discovery-title">Find the right video</h3>
+          <div class="app-showcase-grid" id="video-discovery-grid" aria-labelledby="video-discovery-title">
+            <article class="app-card">
+              <div class="app-heading">
+                <img src="assets/projects/video-locator-icon.svg" width="512" height="512" alt="" loading="lazy" decoding="async" />
+                <div><p class="project-type">Local video search</p><h4>Video Locator</h4></div>
+              </div>
+              <img class="project-visual" src="assets/projects/video-locator-overview-600.webp" srcset="assets/projects/video-locator-overview-600.webp 600w, assets/projects/video-locator-overview-720.webp 720w, assets/projects/video-locator-overview-1200.webp 1200w" sizes="(max-width: 720px) calc(100vw - 64px), (max-width: 1300px) calc(50vw - 70px), 540px" width="1200" height="630" loading="lazy" decoding="async" alt="Video Locator finds local videos by tag or scene and jumps to the matching moment." />
+              <p>Search your local video library by tag or scene description, then jump to the matching moment.</p>
+              <p class="requirements">macOS 14+ · Apple silicon and Intel · Visual search on Apple silicon</p>
+              <div class="project-links">
+                <a href="https://github.com/ixiehao/VideoLocator/releases/latest" aria-label="Download Video Locator">Download</a>
+                <a href="https://ixiehao.github.io/VideoLocator/" aria-label="Video Locator website">Website</a>
+                <a href="https://github.com/ixiehao/VideoLocator" aria-label="Video Locator source on GitHub">Source</a>
+              </div>
+            </article>
+            <article class="app-card">
+              <div class="app-heading">
+                <img src="assets/projects/shotmap-app-icon-88.webp" width="88" height="88" alt="" loading="lazy" decoding="async" />
+                <div><p class="project-type">Video storyboards</p><h4>ShotMap</h4></div>
+              </div>
+              <img class="project-visual" src="assets/projects/shotmap-overview-600.webp" srcset="assets/projects/shotmap-overview-600.webp 600w, assets/projects/shotmap-overview-720.webp 720w, assets/projects/shotmap-overview-1200.webp 1200w" sizes="(max-width: 720px) calc(100vw - 64px), (max-width: 1300px) calc(50vw - 70px), 540px" width="1200" height="630" loading="lazy" decoding="async" alt="ShotMap combines selected highlight frames into a contact sheet with timecodes." />
+              <p>Find the right video at a glance. Choose highlight frames and save a storyboard for each clip, with optional timecodes.</p>
+              <p class="requirements">macOS 13+ · Apple silicon and Intel</p>
+              <div class="project-links">
+                <a href="https://github.com/ixiehao/ShotMap/releases/latest" aria-label="Download ShotMap">Download</a>
+                <a href="https://ixiehao.github.io/ShotMap/" aria-label="ShotMap website">Website</a>
+                <a href="https://github.com/ixiehao/ShotMap" aria-label="ShotMap source on GitHub">Source</a>
+              </div>
+            </article>
           </div>
-          <div class="app-grid">
-          <article class="app-card">
-            <div class="app-heading">
-              <img src="assets/projects/yomigoyomi-icon-88.webp" width="88" height="88" alt="" />
-              <div><p class="project-type">Japanese reading</p><h3>Yomigoyomi <span class="native-name" lang="ja">読みごよみ</span></h3></div>
-            </div>
-            <p>Read with furigana, listen to each sentence, and save words with the context you found them in.</p>
-            <p class="requirements">macOS 14+ · Apple silicon and Intel</p>
-            <div class="project-links">
-              <a href="https://github.com/ixiehao/Yomigoyomi/releases/latest" aria-label="Download Yomigoyomi">Download</a>
-              <a href="https://ixiehao.github.io/Yomigoyomi/" aria-label="Yomigoyomi website">Website</a>
-              <a href="https://github.com/ixiehao/Yomigoyomi" aria-label="Yomigoyomi source on GitHub">Source</a>
-            </div>
-          </article>
-          <article class="app-card">
-            <div class="app-heading">
-              <img src="assets/projects/lumaview-app-icon-88.webp" width="88" height="88" alt="" loading="lazy" decoding="async" />
-              <div><p class="project-type">Image viewer</p><h3>LumaView</h3></div>
-            </div>
-            <p>Browse an entire folder, inspect EXIF data, and read PDFs without importing your files.</p>
-            <p class="requirements">macOS 12+ · Apple silicon and Intel</p>
-            <div class="project-links">
-              <a href="https://github.com/ixiehao/LumaView/releases/latest" aria-label="Download LumaView">Download</a>
-              <a href="https://ixiehao.github.io/LumaView/en/" aria-label="LumaView website">Website</a>
-              <a href="https://github.com/ixiehao/LumaView" aria-label="LumaView source on GitHub">Source</a>
-            </div>
-          </article>
-          <article class="app-card">
-            <div class="app-heading">
-              <img src="assets/projects/mp4flow-app-icon-88.webp" width="88" height="88" alt="" loading="lazy" decoding="async" />
-              <div><p class="project-type">Video conversion</p><h3>MP4Flow</h3></div>
-            </div>
-            <p>Convert videos to MP4, trim and crop clips, or merge them in a batch.</p>
-            <p class="requirements">macOS 13+ · Requires FFmpeg and ffprobe</p>
-            <div class="project-links">
-              <a href="https://github.com/ixiehao/MP4Flow/releases/latest" aria-label="Download MP4Flow">Download</a>
-              <a href="https://ixiehao.github.io/MP4Flow/en/" aria-label="MP4Flow website">Website</a>
-              <a href="https://github.com/ixiehao/MP4Flow" aria-label="MP4Flow source on GitHub">Source</a>
-            </div>
-          </article>
-          <article class="app-card">
-            <div class="app-heading">
-              <img src="assets/projects/any2webp-app-icon-88.webp" width="88" height="88" alt="" loading="lazy" decoding="async" />
-              <div><p class="project-type">Image conversion</p><h3>Any2WebP</h3></div>
-            </div>
-            <p>Compress images and make WebP or GIF animations from pictures or video clips.</p>
-            <p class="requirements">macOS 26+ · Apple silicon · FFmpeg for video</p>
-            <div class="project-links">
-              <a href="https://github.com/ixiehao/Any2WebP/releases/latest" aria-label="Download Any2WebP">Download</a>
-              <a href="https://ixiehao.github.io/Any2WebP/" aria-label="Any2WebP website">Website</a>
-              <a href="https://github.com/ixiehao/Any2WebP" aria-label="Any2WebP source on GitHub">Source</a>
-            </div>
-          </article>
-          <article class="app-card">
-            <div class="app-heading">
-              <img src="assets/projects/ezntfs-app-icon-88.webp" width="88" height="88" alt="" loading="lazy" decoding="async" />
-              <div><p class="project-type">Drive utility</p><h3>ezNTFS</h3></div>
-            </div>
-            <p>Write to external NTFS drives, verify important copies, and safely eject the drive.</p>
-            <p class="requirements">Apple silicon and Intel · Requires macFUSE</p>
-            <div class="project-links">
-              <a href="https://github.com/ixiehao/ezNTFS/releases/latest" aria-label="Download ezNTFS">Download</a>
-              <a href="https://ixiehao.github.io/ezNTFS/" aria-label="ezNTFS website">Website</a>
-              <a href="https://github.com/ixiehao/ezNTFS" aria-label="ezNTFS source on GitHub">Source</a>
-            </div>
-          </article>
-          <article class="app-card">
-            <div class="app-heading">
-              <img src="assets/projects/chengwen-icon-88.webp" width="88" height="88" alt="" loading="lazy" decoding="async" />
-              <div><p class="project-type">Music collection</p><h3><span lang="zh-Hans">澄闻</span> <span class="native-name">Chengwen</span></h3></div>
-            </div>
-            <p>Search supported music services and save available tracks as MP3, FLAC, or other formats for offline listening.</p>
-            <p class="requirements">macOS 12+ · Requires FFmpeg and ffprobe</p>
-            <div class="project-links">
-              <a href="https://github.com/ixiehao/chengwen/releases/latest" aria-label="Download Chengwen">Download</a>
-              <a href="https://github.com/ixiehao/chengwen" aria-label="Chengwen documentation and source">GitHub</a>
-            </div>
-          </article>
-          <article class="app-card" id="macbetter">
-            <div class="app-heading">
-              <img src="assets/projects/macbetter-icon-88.webp" width="88" height="88" alt="" loading="lazy" decoding="async" />
-              <div><p class="project-type">Open-source app directory</p><h3>MacBetter</h3></div>
-            </div>
-            <p>Discover free, open-source Mac apps. Browse offline, find installed apps, and check for updates.</p>
-            <p class="requirements">macOS 14+ · Apple silicon and Intel</p>
-            <div class="project-links">
-              <a href="https://ixiehao.github.io/MacBetter/#desktop" aria-label="Download MacBetter">Download</a>
-              <a href="https://ixiehao.github.io/MacBetter/" aria-label="Browse MacBetter directory">Website</a>
-              <a href="https://github.com/ixiehao/MacBetter" aria-label="MacBetter source on GitHub">Source</a>
-            </div>
-          </article>
+          <h3 class="app-group-heading" id="media-tools-title">Images &amp; video</h3>
+          <div class="app-grid" id="media-tools-grid" aria-labelledby="media-tools-title">
+            <article class="app-card">
+              <div class="app-heading">
+                <img src="assets/projects/lumaview-app-icon-88.webp" width="88" height="88" alt="" loading="lazy" decoding="async" />
+                <div><p class="project-type">Image viewer</p><h4>LumaView</h4></div>
+              </div>
+              <img class="project-visual" src="assets/projects/lumaview-overview-600.webp" srcset="assets/projects/lumaview-overview-600.webp 600w, assets/projects/lumaview-overview-720.webp 720w, assets/projects/lumaview-overview-1200.webp 1200w" sizes="(max-width: 720px) calc(100vw - 64px), (max-width: 1050px) calc(50vw - 70px), 350px" width="1200" height="630" loading="lazy" decoding="async" alt="LumaView browses pictures in multiple windows, inspects EXIF data and reads PDFs." />
+              <p>Browse an entire folder, inspect EXIF data, and read PDFs without importing your files.</p>
+              <p class="requirements">macOS 12+ · Apple silicon and Intel</p>
+              <div class="project-links">
+                <a href="https://github.com/ixiehao/LumaView/releases/latest" aria-label="Download LumaView">Download</a>
+                <a href="https://ixiehao.github.io/LumaView/en/" aria-label="LumaView website">Website</a>
+                <a href="https://github.com/ixiehao/LumaView" aria-label="LumaView source on GitHub">Source</a>
+              </div>
+            </article>
+            <article class="app-card">
+              <div class="app-heading">
+                <img src="assets/projects/any2webp-app-icon-88.webp" width="88" height="88" alt="" loading="lazy" decoding="async" />
+                <div><p class="project-type">Image conversion</p><h4>Any2WebP</h4></div>
+              </div>
+              <img class="project-visual" src="assets/projects/any2webp-overview-600.webp" srcset="assets/projects/any2webp-overview-600.webp 600w, assets/projects/any2webp-overview-720.webp 720w, assets/projects/any2webp-overview-1200.webp 1200w" sizes="(max-width: 720px) calc(100vw - 64px), (max-width: 1050px) calc(50vw - 70px), 350px" width="1200" height="630" loading="lazy" decoding="async" alt="Any2WebP compares GIF and WebP and converts, compresses and animates images." />
+              <p>Compress images and make WebP or GIF animations from pictures or video clips.</p>
+              <p class="requirements">macOS 26+ · Apple silicon · FFmpeg for video</p>
+              <div class="project-links">
+                <a href="https://github.com/ixiehao/Any2WebP/releases/latest" aria-label="Download Any2WebP">Download</a>
+                <a href="https://ixiehao.github.io/Any2WebP/" aria-label="Any2WebP website">Website</a>
+                <a href="https://github.com/ixiehao/Any2WebP" aria-label="Any2WebP source on GitHub">Source</a>
+              </div>
+            </article>
+            <article class="app-card">
+              <div class="app-heading">
+                <img src="assets/projects/mp4flow-app-icon-88.webp" width="88" height="88" alt="" loading="lazy" decoding="async" />
+                <div><p class="project-type">Video conversion</p><h4>MP4Flow</h4></div>
+              </div>
+              <img class="project-visual" src="assets/projects/mp4flow-overview-600.webp" srcset="assets/projects/mp4flow-overview-600.webp 600w, assets/projects/mp4flow-overview-720.webp 720w, assets/projects/mp4flow-overview-1200.webp 1200w" sizes="(max-width: 720px) calc(100vw - 64px), (max-width: 1050px) calc(50vw - 70px), 350px" width="1200" height="630" loading="lazy" decoding="async" alt="MP4Flow batch converts video to MP4, trims, crops and merges clips." />
+              <p>Convert videos to MP4, trim and crop clips, or merge them in a batch.</p>
+              <p class="requirements">macOS 13+ · Requires FFmpeg and ffprobe</p>
+              <div class="project-links">
+                <a href="https://github.com/ixiehao/MP4Flow/releases/latest" aria-label="Download MP4Flow">Download</a>
+                <a href="https://ixiehao.github.io/MP4Flow/en/" aria-label="MP4Flow website">Website</a>
+                <a href="https://github.com/ixiehao/MP4Flow" aria-label="MP4Flow source on GitHub">Source</a>
+              </div>
+            </article>
+          </div>
+          <h3 class="app-group-heading" id="everyday-apps-title">More for the Mac</h3>
+          <div class="app-showcase-grid" id="everyday-apps-grid" aria-labelledby="everyday-apps-title">
+            <article class="app-card">
+              <div class="app-heading">
+                <img src="assets/projects/ezntfs-app-icon-88.webp" width="88" height="88" alt="" loading="lazy" decoding="async" />
+                <div><p class="project-type">Drive utility</p><h4>ezNTFS</h4></div>
+              </div>
+              <img class="project-visual" src="assets/projects/ezntfs-overview-600.webp" srcset="assets/projects/ezntfs-overview-600.webp 600w, assets/projects/ezntfs-overview-720.webp 720w, assets/projects/ezntfs-overview-1200.webp 1200w" sizes="(max-width: 720px) calc(100vw - 64px), (max-width: 1300px) calc(50vw - 70px), 540px" width="1200" height="630" loading="lazy" decoding="async" alt="ezNTFS mounts external NTFS drives, verifies copies and safely ejects drives on Mac." />
+              <p>Write to external NTFS drives, verify important copies, and safely eject the drive.</p>
+              <p class="requirements">Apple silicon and Intel · Requires macFUSE</p>
+              <div class="project-links">
+                <a href="https://github.com/ixiehao/ezNTFS/releases/latest" aria-label="Download ezNTFS">Download</a>
+                <a href="https://ixiehao.github.io/ezNTFS/" aria-label="ezNTFS website">Website</a>
+                <a href="https://github.com/ixiehao/ezNTFS" aria-label="ezNTFS source on GitHub">Source</a>
+              </div>
+            </article>
+            <article class="app-card" id="macbetter">
+              <div class="app-heading">
+                <img src="assets/projects/macbetter-icon-88.webp" width="88" height="88" alt="" loading="lazy" decoding="async" />
+                <div><p class="project-type">Open-source app directory</p><h4>MacBetter</h4></div>
+              </div>
+              <img class="project-visual" src="assets/projects/macbetter-overview-600.webp" srcset="assets/projects/macbetter-overview-600.webp 600w, assets/projects/macbetter-overview-720.webp 720w, assets/projects/macbetter-overview-1200.webp 1200w" sizes="(max-width: 720px) calc(100vw - 64px), (max-width: 1300px) calc(50vw - 70px), 540px" width="1200" height="630" loading="lazy" decoding="async" alt="MacBetter helps find free open-source Mac apps using search and filters." />
+              <p>Discover free, open-source Mac apps. Browse offline, find installed apps, and check for updates.</p>
+              <p class="requirements">macOS 14+ · Apple silicon and Intel</p>
+              <div class="project-links">
+                <a href="https://ixiehao.github.io/MacBetter/#desktop" aria-label="Download MacBetter">Download</a>
+                <a href="https://ixiehao.github.io/MacBetter/" aria-label="Browse MacBetter directory">Website</a>
+                <a href="https://github.com/ixiehao/MacBetter" aria-label="MacBetter source on GitHub">Source</a>
+              </div>
+            </article>
+            <article class="app-card">
+              <div class="app-heading">
+                <img src="assets/projects/yomigoyomi-icon-88.webp" width="88" height="88" alt="" />
+                <div><p class="project-type">Japanese reading</p><h4>Yomigoyomi <span class="native-name" lang="ja">読みごよみ</span></h4></div>
+              </div>
+              <img class="project-visual" src="assets/projects/yomigoyomi-overview-600.webp" srcset="assets/projects/yomigoyomi-overview-600.webp 600w, assets/projects/yomigoyomi-overview-720.webp 720w, assets/projects/yomigoyomi-overview-1200.webp 1200w" sizes="(max-width: 720px) calc(100vw - 64px), (max-width: 1300px) calc(50vw - 70px), 540px" width="1200" height="630" loading="lazy" decoding="async" alt="Yomigoyomi displays Japanese reading with furigana, sentence audio and vocabulary in context." />
+              <p>Read with furigana, listen to each sentence, and save words with the context you found them in.</p>
+              <p class="requirements">macOS 14+ · Apple silicon and Intel</p>
+              <div class="project-links">
+                <a href="https://github.com/ixiehao/Yomigoyomi/releases/latest" aria-label="Download Yomigoyomi">Download</a>
+                <a href="https://ixiehao.github.io/Yomigoyomi/" aria-label="Yomigoyomi website">Website</a>
+                <a href="https://github.com/ixiehao/Yomigoyomi" aria-label="Yomigoyomi source on GitHub">Source</a>
+              </div>
+            </article>
+            <article class="app-card">
+              <div class="app-heading">
+                <img src="assets/projects/chengwen-icon-88.webp" width="88" height="88" alt="" loading="lazy" decoding="async" />
+                <div><p class="project-type">Music collection</p><h4><span lang="zh-Hans">澄闻</span> <span class="native-name">Chengwen</span></h4></div>
+              </div>
+              <img class="project-visual" src="assets/projects/chengwen-overview-600.webp" srcset="assets/projects/chengwen-overview-600.webp 600w, assets/projects/chengwen-overview-720.webp 720w, assets/projects/chengwen-overview-1200.webp 1200w" sizes="(max-width: 720px) calc(100vw - 64px), (max-width: 1300px) calc(50vw - 70px), 540px" width="1200" height="630" loading="lazy" decoding="async" alt="Chengwen searches supported music services and saves authorized tracks and lyrics." />
+              <p>Search supported music services and save authorized tracks as MP3, FLAC, or other formats for offline listening.</p>
+              <p class="requirements">macOS 12+ · Requires FFmpeg and ffprobe</p>
+              <div class="project-links">
+                <a href="https://github.com/ixiehao/chengwen/releases/latest" aria-label="Download Chengwen">Download</a>
+                <a href="https://github.com/ixiehao/chengwen" aria-label="Chengwen documentation and source">GitHub</a>
+              </div>
+            </article>
           </div>
         </section>
 
