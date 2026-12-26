@@ -18,6 +18,8 @@ ROOT = Path(__file__).resolve().parent.parent
 LANGUAGE_NAMES = {'en': 'English', 'zh': '简体中文', 'fr': 'Français', 'ru': 'Русский', 'es': 'Español', 'ja': '日本語', 'ko': '한국어'}
 VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param', 'source', 'track', 'wbr'}
 SKIP = { 'nav', 'script', 'style', 'svg', 'noscript', 'template', 'button', 'input', 'select'}
+AI_CRAWLERS = ('GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot',
+               'Claude-User', 'PerplexityBot', 'Google-Extended', 'Applebot-Extended', 'CCBot')
 
 class Node:
     def __init__(self, tag='', attrs=(), parent=None):
@@ -194,8 +196,14 @@ def build(config, check=False):
     lines += ['', '## Optional', '', f'- [Source and project documentation]({config["source_url"]})', '']
     compare_or_write(directory/'llms.txt', '\n'.join(lines), check)
     compare_or_write(directory/'indexnow-key.txt', ownership_key(config)+'\n', check)
+    robots = (directory/'robots.txt').read_text()
     for url in config.get('root_sitemaps', []):
-        require('Sitemap: '+url in (directory/'robots.txt').read_text(), 'Domain-root robots is missing '+url)
+        require('Sitemap: '+url in robots, 'Domain-root robots is missing '+url)
+    require(re.search(r'^User-agent: \*\nAllow: /$', robots, re.M) is not None,
+            'Domain-root robots must allow all crawlers')
+    for agent in AI_CRAWLERS:
+        require(re.search(rf'^User-agent: {re.escape(agent)}\nAllow: /$', robots, re.M) is not None,
+                f'Domain-root robots must explicitly allow {agent}')
     return len(ids)
 
 def notification(config):
