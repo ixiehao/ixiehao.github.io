@@ -8,19 +8,19 @@
 
 ## Projects
 
-- [Yomigoyomi](https://ixiehao.github.io/Yomigoyomi/): Japanese reading, listening and vocabulary practice on macOS.
-- [Video Locator](https://ixiehao.github.io/VideoLocator/): Find videos by tag or scene description and jump to the matching moment.
+- [Yomigoyomi](https://ixiehao.github.io/Yomigoyomi/llms.txt): Japanese reading, listening and vocabulary practice on macOS.
+- [Video Locator](https://ixiehao.github.io/VideoLocator/llms.txt): Find videos by tag or scene description and jump to the matching moment.
 - [Chengwen](https://github.com/ixiehao/chengwen): Music search and offline collection for macOS.
 - [MacBetter](https://ixiehao.github.io/MacBetter/llms.txt): Free and open-source macOS app directory and desktop app.
 - [LumaView](https://ixiehao.github.io/LumaView/llms.txt): Native macOS image and PDF viewer.
 - [MP4Flow](https://ixiehao.github.io/MP4Flow/llms.txt): Local MP4 conversion and lightweight video editing.
 - [ShotMap](https://ixiehao.github.io/ShotMap/llms.txt): Find the right video at a glance with storyboards of selected highlight frames.
-- [Any2WebP](https://ixiehao.github.io/Any2WebP/): Image conversion, compression, and WebP or GIF animation editing.
+- [Any2WebP](https://ixiehao.github.io/Any2WebP/llms.txt): Image conversion, compression, and WebP or GIF animation editing.
 - [ezNTFS](https://ixiehao.github.io/ezNTFS/llms.txt): Read and write external NTFS drives on macOS.
-- [VehicleName](https://ixiehao.github.io/VehicleName/): Car brands, models, terminology, and regional aliases in four languages.
-- [MotorcycleName](https://ixiehao.github.io/MotorcycleName/): Motorcycle brands, models, classes, and regional aliases in four languages.
-- [NextFramePlayer](https://ixiehao.github.io/NextFramePlayer/): Frame-accurate macOS video player and embeddable Swift player kit, in early development.
-- [SingYourWayUp](https://ixiehao.github.io/SingYourWayUp/): Practise a song one line at a time on macOS, available as a preview build.
+- [VehicleName](https://ixiehao.github.io/VehicleName/llms.txt): Car brands, models, terminology, and regional aliases in four languages.
+- [MotorcycleName](https://ixiehao.github.io/MotorcycleName/llms.txt): Motorcycle brands, models, classes, and regional aliases in four languages.
+- [NextFramePlayer](https://ixiehao.github.io/NextFramePlayer/llms.txt): Frame-accurate macOS video player and embeddable Swift player kit, in early development.
+- [SingYourWayUp](https://ixiehao.github.io/SingYourWayUp/llms.txt): Practise a song one line at a time on macOS, available as a preview build.
 
 ## Optional
 

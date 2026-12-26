@@ -25,12 +25,12 @@
   "projects": [
     {
       "name": "Yomigoyomi",
-      "url": "https://ixiehao.github.io/Yomigoyomi/",
+      "url": "https://ixiehao.github.io/Yomigoyomi/llms.txt",
       "description": "Japanese reading, listening and vocabulary practice on macOS."
     },
     {
       "name": "Video Locator",
-      "url": "https://ixiehao.github.io/VideoLocator/",
+      "url": "https://ixiehao.github.io/VideoLocator/llms.txt",
       "description": "Find videos by tag or scene description and jump to the matching moment."
     },
     {
@@ -60,7 +60,7 @@
     },
     {
       "name": "Any2WebP",
-      "url": "https://ixiehao.github.io/Any2WebP/",
+      "url": "https://ixiehao.github.io/Any2WebP/llms.txt",
       "description": "Image conversion, compression, and WebP or GIF animation editing."
     },
     {
@@ -70,22 +70,22 @@
     },
     {
       "name": "VehicleName",
-      "url": "https://ixiehao.github.io/VehicleName/",
+      "url": "https://ixiehao.github.io/VehicleName/llms.txt",
       "description": "Car brands, models, terminology, and regional aliases in four languages."
     },
     {
       "name": "MotorcycleName",
-      "url": "https://ixiehao.github.io/MotorcycleName/",
+      "url": "https://ixiehao.github.io/MotorcycleName/llms.txt",
       "description": "Motorcycle brands, models, classes, and regional aliases in four languages."
     },
     {
       "name": "NextFramePlayer",
-      "url": "https://ixiehao.github.io/NextFramePlayer/",
+      "url": "https://ixiehao.github.io/NextFramePlayer/llms.txt",
       "description": "Frame-accurate macOS video player and embeddable Swift player kit, in early development."
     },
     {
       "name": "SingYourWayUp",
-      "url": "https://ixiehao.github.io/SingYourWayUp/",
+      "url": "https://ixiehao.github.io/SingYourWayUp/llms.txt",
       "description": "Practise a song one line at a time on macOS, available as a preview build."
     }
   ]
