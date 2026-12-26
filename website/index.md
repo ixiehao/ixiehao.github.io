@@ -1,6 +1,6 @@
 # iXiehao — Independent Mac apps and open projects
 
-> Independent Mac apps by iXiehao for learning Japanese, searching video, working with media and drives, plus an open-source app directory and multilingual datasets.
+> Independent Mac apps by iXiehao for practising songs and Japanese, finding the exact frame in video, working with media and drives, plus an open-source app directory and multilingual datasets.
 
 <https://ixiehao.github.io/>
 
@@ -8,13 +8,13 @@ Independent software by iXiehao
 
 ## Useful tools. Made for Mac.
 
-I build apps to read Japanese, find moments in video, and make everyday work on a Mac easier.
+I build apps to learn songs and Japanese, find the exact frame in video, and make everyday work on a Mac easier.
 
  [Explore apps](https://ixiehao.github.io/#apps)
 
 ### Mac apps
 
-#### Find the right video
+#### Video tools
 
 Local video search
 
@@ -28,6 +28,18 @@ macOS 14+ · Apple silicon and Intel · Visual search on Apple silicon
 
 [Download](https://github.com/ixiehao/VideoLocator/releases/latest) [Website](https://ixiehao.github.io/VideoLocator/) [Source](https://github.com/ixiehao/VideoLocator)
 
+Frame-accurate video player
+
+##### NextFramePlayer
+
+![NextFramePlayer pauses on the exact frame with a filmstrip under the timeline and a playlist sidebar.](https://ixiehao.github.io/assets/projects/nextframeplayer-overview-600.webp)
+
+Find the exact frame with filmstrip previews and frame-by-frame step, or embed the same Swift player kit in your own Mac app.
+
+macOS 13+ · Apple silicon and Intel
+
+[Download](https://github.com/ixiehao/NextFramePlayer/releases/latest) [Website](https://ixiehao.github.io/NextFramePlayer/) [Source](https://github.com/ixiehao/NextFramePlayer)
+
 Video storyboards
 
 ##### ShotMap
@@ -40,7 +52,57 @@ macOS 13+ · Apple silicon and Intel
 
 [Download](https://github.com/ixiehao/ShotMap/releases/latest) [Website](https://ixiehao.github.io/ShotMap/) [Source](https://github.com/ixiehao/ShotMap)
 
-#### Images & video
+Video conversion
+
+##### MP4Flow
+
+![MP4Flow batch converts video to MP4, trims, crops and merges clips.](https://ixiehao.github.io/assets/projects/mp4flow-overview-600.webp)
+
+Convert videos to MP4, trim and crop clips, or merge them in a batch.
+
+macOS 13+ · Requires FFmpeg and ffprobe
+
+[Download](https://github.com/ixiehao/MP4Flow/releases/latest) [Website](https://ixiehao.github.io/MP4Flow/en/) [Source](https://github.com/ixiehao/MP4Flow)
+
+#### Music & language
+
+Japanese reading
+
+##### Yomigoyomi 読みごよみ
+
+![Yomigoyomi displays Japanese reading with furigana, sentence audio and vocabulary in context.](https://ixiehao.github.io/assets/projects/yomigoyomi-overview-600.webp)
+
+Read with furigana, listen to each sentence, and save words with the context you found them in.
+
+macOS 14+ · Apple silicon and Intel
+
+[Download](https://github.com/ixiehao/Yomigoyomi/releases/latest) [Website](https://ixiehao.github.io/Yomigoyomi/) [Source](https://github.com/ixiehao/Yomigoyomi)
+
+Line-by-line singing practice
+
+##### Sing Your Way Up
+
+![Sing Your Way Up aligns a song line by line so you can loop, slow down and transpose each line.](https://ixiehao.github.io/assets/projects/singyourwayup-overview-600.webp)
+
+Bring your own audio and lyrics, align them on your Mac, then loop, slow down and transpose any line until you can sing it.
+
+macOS 14+ · Apple silicon
+
+[Download](https://github.com/ixiehao/SingYourWayUp/releases/latest) [Website](https://ixiehao.github.io/SingYourWayUp/) [Source](https://github.com/ixiehao/SingYourWayUp)
+
+Music collection
+
+##### 澄闻 Chengwen
+
+![Chengwen searches supported music services and saves authorized tracks and lyrics.](https://ixiehao.github.io/assets/projects/chengwen-overview-600.webp)
+
+Search supported music services and save authorized tracks as MP3, FLAC, or other formats for offline listening.
+
+macOS 12+ · Requires FFmpeg and ffprobe
+
+[Download](https://github.com/ixiehao/chengwen/releases/latest) [GitHub](https://github.com/ixiehao/chengwen)
+
+#### Images & everyday tools
 
 Image viewer
 
@@ -66,20 +128,6 @@ macOS 26+ · Apple silicon · FFmpeg for video
 
 [Download](https://github.com/ixiehao/Any2WebP/releases/latest) [Website](https://ixiehao.github.io/Any2WebP/) [Source](https://github.com/ixiehao/Any2WebP)
 
-Video conversion
-
-##### MP4Flow
-
-![MP4Flow batch converts video to MP4, trims, crops and merges clips.](https://ixiehao.github.io/assets/projects/mp4flow-overview-600.webp)
-
-Convert videos to MP4, trim and crop clips, or merge them in a batch.
-
-macOS 13+ · Requires FFmpeg and ffprobe
-
-[Download](https://github.com/ixiehao/MP4Flow/releases/latest) [Website](https://ixiehao.github.io/MP4Flow/en/) [Source](https://github.com/ixiehao/MP4Flow)
-
-#### More for the Mac
-
 Drive utility
 
 ##### ezNTFS
@@ -103,30 +151,6 @@ Discover free, open-source Mac apps. Browse offline, find installed apps, and ch
 macOS 14+ · Apple silicon and Intel
 
 [Download](https://ixiehao.github.io/MacBetter/#desktop) [Website](https://ixiehao.github.io/MacBetter/) [Source](https://github.com/ixiehao/MacBetter)
-
-Japanese reading
-
-##### Yomigoyomi 読みごよみ
-
-![Yomigoyomi displays Japanese reading with furigana, sentence audio and vocabulary in context.](https://ixiehao.github.io/assets/projects/yomigoyomi-overview-600.webp)
-
-Read with furigana, listen to each sentence, and save words with the context you found them in.
-
-macOS 14+ · Apple silicon and Intel
-
-[Download](https://github.com/ixiehao/Yomigoyomi/releases/latest) [Website](https://ixiehao.github.io/Yomigoyomi/) [Source](https://github.com/ixiehao/Yomigoyomi)
-
-Music collection
-
-##### 澄闻 Chengwen
-
-![Chengwen searches supported music services and saves authorized tracks and lyrics.](https://ixiehao.github.io/assets/projects/chengwen-overview-600.webp)
-
-Search supported music services and save authorized tracks as MP3, FLAC, or other formats for offline listening.
-
-macOS 12+ · Requires FFmpeg and ffprobe
-
-[Download](https://github.com/ixiehao/chengwen/releases/latest) [GitHub](https://github.com/ixiehao/chengwen)
 
 ### Open data
 

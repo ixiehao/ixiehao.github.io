@@ -13,6 +13,8 @@ The homepage uses 88 × 88 lossless WebP exports of the official PNG icons (44 C
 | `projects/video-locator-icon.svg` | [Video Locator icon](https://ixiehao.github.io/VideoLocator/assets/video-locator.svg) | [MIT](https://github.com/ixiehao/VideoLocator/blob/main/LICENSE) |
 | `projects/chengwen-icon.png` | [Chengwen logo](https://github.com/ixiehao/chengwen/blob/main/Assets/Brand/ChengWen.png) | [MIT](https://github.com/ixiehao/chengwen/blob/main/LICENSE) |
 | `projects/macbetter-icon.png` | [MacBetter, 192 px export](https://github.com/ixiehao/MacBetter/blob/main/website/assets/favicon-192.png) | [MIT](https://github.com/ixiehao/MacBetter/blob/main/LICENSE) |
+| `projects/nextframeplayer-app-icon.png` | [NextFramePlayer, 512 px export](https://github.com/ixiehao/NextFramePlayer/blob/main/website/assets/icon-512.png) | [MIT](https://github.com/ixiehao/NextFramePlayer/blob/main/LICENSE) |
+| `projects/singyourwayup-app-icon.png` | [Sing Your Way Up logo](https://github.com/ixiehao/SingYourWayUp/blob/main/website/assets/logo.png) | [MIT](https://github.com/ixiehao/SingYourWayUp/blob/main/LICENSE) |
 
 All projects are maintained by ixiehao. Keep their respective license and attribution information with any redistribution. Interface symbols use the existing [Tabler Icons Outline sprite and MIT notice](TABLER-ICONS-LICENSE.md).
 

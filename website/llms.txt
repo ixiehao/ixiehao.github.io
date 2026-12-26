@@ -1,6 +1,6 @@
 # iXiehao
 
-> Independent Mac apps by iXiehao for learning Japanese, searching video, working with media and drives, plus an open-source app directory and multilingual datasets.
+> Independent Mac apps by iXiehao for practising songs and Japanese, finding the exact frame in video, working with media and drives, plus an open-source app directory and multilingual datasets.
 
 ## Pages
 
