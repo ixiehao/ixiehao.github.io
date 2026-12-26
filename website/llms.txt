@@ -17,6 +17,10 @@
 - [ShotMap](https://ixiehao.github.io/ShotMap/llms.txt): Find the right video at a glance with storyboards of selected highlight frames.
 - [Any2WebP](https://ixiehao.github.io/Any2WebP/): Image conversion, compression, and WebP or GIF animation editing.
 - [ezNTFS](https://ixiehao.github.io/ezNTFS/llms.txt): Read and write external NTFS drives on macOS.
+- [VehicleName](https://ixiehao.github.io/VehicleName/): Car brands, models, terminology, and regional aliases in four languages.
+- [MotorcycleName](https://ixiehao.github.io/MotorcycleName/): Motorcycle brands, models, classes, and regional aliases in four languages.
+- [NextFramePlayer](https://ixiehao.github.io/NextFramePlayer/): Frame-accurate macOS video player and embeddable Swift player kit, in early development.
+- [SingYourWayUp](https://ixiehao.github.io/SingYourWayUp/): Practise a song one line at a time on macOS, available as a preview build.
 
 ## Optional
 

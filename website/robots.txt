@@ -8,3 +8,9 @@ Sitemap: https://ixiehao.github.io/MP4Flow/sitemap.xml
 Sitemap: https://ixiehao.github.io/ShotMap/sitemap.xml
 Sitemap: https://ixiehao.github.io/Any2WebP/sitemap.xml
 Sitemap: https://ixiehao.github.io/ezNTFS/sitemap.xml
+Sitemap: https://ixiehao.github.io/Yomigoyomi/sitemap.xml
+Sitemap: https://ixiehao.github.io/VideoLocator/sitemap.xml
+Sitemap: https://ixiehao.github.io/VehicleName/sitemap.xml
+Sitemap: https://ixiehao.github.io/MotorcycleName/sitemap.xml
+Sitemap: https://ixiehao.github.io/NextFramePlayer/sitemap.xml
+Sitemap: https://ixiehao.github.io/SingYourWayUp/sitemap.xml
