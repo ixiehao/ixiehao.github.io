@@ -4,6 +4,7 @@
 Python standard library only. No browser dependencies, analytics or login data.
 """
 import argparse
+from hashlib import sha256
 from html.parser import HTMLParser
 import json
 from pathlib import Path
@@ -164,10 +165,56 @@ def inspect_page(html, canonical, language, urls):
 
 def compare_or_write(path, value, check):
     if check:
-        require(path.is_file() and path.read_text() == value, f'Stale or missing {path.name}: run npm run build:website')
-    else:
+        label = path.relative_to(ROOT) if path.is_relative_to(ROOT) else path.name
+        require(path.is_file() and path.read_text() == value, f'Stale or missing {label}: run npm run build:website')
+    elif not path.is_file() or path.read_text() != value:
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(value)
+
+def version_stylesheet(html, canonical, site, digest):
+    links = [node.attrs.get('href', '') for node in Document(html).root.nodes()
+             if node.tag == 'link' and 'stylesheet' in node.attrs.get('rel', '').split()
+             and urljoin(canonical, node.attrs.get('href', '')).split('?')[0] == site+'styles.css']
+    require(len(links) == 1, f'{canonical}: expected one link to styles.css')
+    href = links[0]
+    require(re.fullmatch(r'(?:[^?#]+)(?:\?v=[a-zA-Z0-9]*)?', href) is not None,
+            f'{canonical}: unexpected styles.css query parameter')
+    updated = href.split('?')[0] + '?v=' + digest
+    # Preserve the original HTML formatting and absolute/relative URL spelling.
+    pattern = r'(<link\b[^>]*?\s+href\s*=\s*)(["\'])' + re.escape(href) + r'\2'
+    html, edits = re.subn(pattern, lambda match: match[1] + match[2] + updated + match[2], html)
+    require(edits == 1, f'{canonical}: could not uniquely update stylesheet link')
+    return html
+
+def robots_with_sitemaps(robots, sitemaps):
+    require(len(sitemaps) == len(set(sitemaps)), 'Duplicate root sitemap configuration')
+    require(re.search(r'^User-agent: \*\nAllow: /$', robots, re.M) is not None,
+            'Domain-root robots must allow all crawlers')
+    for agent in AI_CRAWLERS:
+        require(re.search(rf'^User-agent: {re.escape(agent)}\nAllow: /$', robots, re.M) is not None,
+                f'Domain-root robots must explicitly allow {agent}')
+    policy = re.sub(r'^\s*Sitemap:[^\n]*\n?', '', robots, flags=re.M | re.I).rstrip()
+    return policy + '\n\n' + ''.join('Sitemap: '+url+'\n' for url in sitemaps)
+
+def validate_project_discovery(config, html):
+    site = config['site_url']
+    projects = config.get('projects', [])
+    urls = [project['url'] for project in projects]
+    require(len(urls) == len(set(urls)), 'Duplicate project reading URL')
+    site_indexes = [url for url in urls if url.startswith(site)]
+    require(all(url.endswith('/llms.txt') for url in site_indexes),
+            'Project reading URLs on this domain must point to llms.txt')
+    expected = {site+'sitemap.xml'} | {url.removesuffix('llms.txt')+'sitemap.xml' for url in site_indexes}
+    actual = set(config['root_sitemaps'])
+    require(expected == actual,
+            f'Project discovery sitemap mismatch: missing {sorted(expected-actual)}, extra {sorted(actual-expected)}')
+    for card in Document(html).root.nodes():
+        if card.tag != 'article' or not {'app-card', 'data-card'}.intersection(card.attrs.get('class', '').split()):
+            continue
+        links = [node.attrs.get('href', '') for node in card.nodes() if node.tag == 'a']
+        matches = [url for url in site_indexes if any(link.startswith(url.removesuffix('llms.txt')) for link in links)]
+        matches += [url for url in urls if url not in site_indexes and url.rstrip('/') in {link.rstrip('/') for link in links}]
+        require(len(matches) == 1, f'Homepage project must have one reading index entry: {" ".join(card.text().split())[:100]}')
 
 def ownership_key(config):
     value = (ROOT/config['key_file']).read_text().strip()
@@ -183,27 +230,32 @@ def build(config, check=False):
     locations = [node.text for node in sitemap.findall('{*}url/{*}loc')]
     require(len(locations) == len(urls) and set(locations) == set(urls.values()), 'Sitemap does not match actual canonical languages')
     summaries = {}
+    outputs = {}
+    digest = sha256((directory/'styles.css').read_bytes()).hexdigest()[:12]
     for language, canonical in urls.items():
         folder = directory/('' if language == 'en' else language)
-        text, description = inspect_page((folder/'index.html').read_text(), canonical, language, urls)
+        path = folder/'index.html'
+        html = version_stylesheet(path.read_text(), canonical, site, digest)
+        if language == 'en':
+            validate_project_discovery(config, html)
+        outputs[path] = html
+        text, description = inspect_page(html, canonical, language, urls)
         summaries[language] = description
-        compare_or_write(folder/'index.md', text, check)
+        outputs[folder/'index.md'] = text
+    not_found = directory/'404.html'
+    outputs[not_found] = version_stylesheet(not_found.read_text(), site+'404.html', site, digest)
     lines = ['# '+config['name'], '', '> '+summaries['en'], '', '## Pages', '']
     lines += [f'- [{LANGUAGE_NAMES.get(language, language)}]({canonical}index.md)' for language, canonical in urls.items()]
     if config.get('projects'):
         lines += ['', '## Projects', '']
         lines += [f'- [{project["name"]}]({project["url"]}): {project["description"]}' for project in config['projects']]
     lines += ['', '## Optional', '', f'- [Source and project documentation]({config["source_url"]})', '']
-    compare_or_write(directory/'llms.txt', '\n'.join(lines), check)
-    compare_or_write(directory/'indexnow-key.txt', ownership_key(config)+'\n', check)
-    robots = (directory/'robots.txt').read_text()
-    for url in config.get('root_sitemaps', []):
-        require('Sitemap: '+url in robots, 'Domain-root robots is missing '+url)
-    require(re.search(r'^User-agent: \*\nAllow: /$', robots, re.M) is not None,
-            'Domain-root robots must allow all crawlers')
-    for agent in AI_CRAWLERS:
-        require(re.search(rf'^User-agent: {re.escape(agent)}\nAllow: /$', robots, re.M) is not None,
-                f'Domain-root robots must explicitly allow {agent}')
+    outputs[directory/'llms.txt'] = '\n'.join(lines)
+    outputs[directory/'indexnow-key.txt'] = ownership_key(config)+'\n'
+    robots = directory/'robots.txt'
+    outputs[robots] = robots_with_sitemaps(robots.read_text(), config['root_sitemaps'])
+    for path, value in outputs.items():
+        compare_or_write(path, value, check)
     return len(ids)
 
 def notification(config):
@@ -224,6 +276,48 @@ def notify(config):
         print(f'IndexNow HTTP {response.status}: {len(payload["urlList"])} URLs received'+('; key verification pending' if response.status == 202 else '')+'. Indexing and AI citations are not confirmed.')
 
 class SelfTests(unittest.TestCase):
+    def test_stylesheet_versions_preserve_relative_and_root_links(self):
+        site = 'https://example.com/'
+        for href in ('styles.css?v=old', '/styles.css', '../styles.css?v=old'):
+            with self.subTest(href=href):
+                canonical = site+'fr/' if href.startswith('../') else site+'404.html'
+                html = f'<link rel="stylesheet" href="{href}" />'
+                expected = html.replace(href, href.split('?')[0]+'?v=123456789abc')
+                self.assertEqual(version_stylesheet(html, canonical, site, '123456789abc'), expected)
+                self.assertEqual(version_stylesheet(expected, canonical, site, '123456789abc'), expected)
+
+    def test_missing_or_duplicate_stylesheet_is_rejected(self):
+        site = 'https://example.com/'
+        link = '<link rel="stylesheet" href="styles.css" />'
+        for html in ('', link+link):
+            with self.assertRaisesRegex(ValueError, 'expected one link'):
+                version_stylesheet(html, site, site, '123456789abc')
+
+    def test_robots_sync_replaces_only_sitemap_declarations(self):
+        policy = '# Crawl policy\n\n' + '\n\n'.join(f'User-agent: {agent}\nAllow: /' for agent in ('*', *AI_CRAWLERS))
+        robots = policy + '\n\nSitemap: https://example.com/old.xml\n'
+        sitemaps = ['https://example.com/sitemap.xml', 'https://example.com/app/sitemap.xml']
+        expected = policy + '\n\n' + ''.join(f'Sitemap: {url}\n' for url in sitemaps)
+        self.assertEqual(robots_with_sitemaps(robots, sitemaps), expected)
+        self.assertEqual(robots_with_sitemaps(expected, sitemaps), expected)
+        with self.assertRaisesRegex(ValueError, 'explicitly allow GPTBot'):
+            robots_with_sitemaps(robots.replace('User-agent: GPTBot\nAllow: /', ''), sitemaps)
+        with self.assertRaisesRegex(ValueError, 'Duplicate root sitemap'):
+            robots_with_sitemaps(robots, sitemaps*2)
+
+    def test_project_discovery_rejects_missing_entries(self):
+        site = 'https://example.com/'
+        config = {'site_url': site, 'root_sitemaps': [site+'sitemap.xml', site+'App/sitemap.xml'],
+                  'projects': [{'url': site+'App/llms.txt'}, {'url': 'https://github.com/owner/other'}]}
+        html = '<article class="app-card"><a href="https://example.com/App/en/">App</a></article>'
+        html += '<article class="data-card"><a href="https://github.com/owner/other">Other</a></article>'
+        validate_project_discovery(config, html)
+        with self.assertRaisesRegex(ValueError, 'Homepage project'):
+            validate_project_discovery(config, html.replace('/owner/other', '/owner/missing'))
+        config['root_sitemaps'].pop()
+        with self.assertRaisesRegex(ValueError, 'sitemap mismatch'):
+            validate_project_discovery(config, html)
+
     def test_markdown_preserves_real_text_links_and_commands(self):
         doc = Document('<body><header>Menu</header><main><h1>日本語</h1><p>说明 <a href="download/">下载</a></p><pre>brew install ffmpeg</pre><script>tracking()</script></main></body>')
         text = markdown(doc.find('body'), 'https://example.com/app/')
@@ -272,7 +366,7 @@ def main():
         notify(config)
     else:
         count = build(config, args.check)
-        print(f'{config["name"]}: {"checked" if args.check else "generated"} {count} Markdown editions, llms.txt, metadata and canonical routes.')
+        print(f'{config["name"]}: {"checked" if args.check else "generated"} {count} Markdown editions, llms.txt, CSS versions, project discovery, metadata and canonical routes.')
     return 0
 
 if __name__ == '__main__':
