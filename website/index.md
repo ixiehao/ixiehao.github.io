@@ -124,7 +124,7 @@ Image conversion
 
 Compress images and make WebP or GIF animations from pictures or video clips.
 
-macOS 26+ · Apple silicon · FFmpeg for video
+v0.3.0 · macOS 13+ · Apple silicon and Intel · Apple-notarized, Developer ID signed · FFmpeg for video
 
 [Download](https://github.com/ixiehao/Any2WebP/releases/latest) [Website](https://ixiehao.github.io/Any2WebP/) [Source](https://github.com/ixiehao/Any2WebP)
 
