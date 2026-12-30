@@ -1,8 +1,10 @@
 # Project icons and screenshots
 
+The original site code and documentation are available under the [MIT License](../LICENSE.txt). Brand marks, project icons, screenshots and third-party materials retain their existing rights and attribution.
+
 The homepage uses 88 × 88 lossless WebP exports of the official PNG icons (44 CSS px at 2×). Original PNG files remain available for external links. The Video Locator SVG is unchanged. They identify the linked projects; they are not Tabler interface icons.
 
-| Local asset | Official source | License |
+| Local asset | Official source | Project license |
 | --- | --- | --- |
 | `projects/shotmap-app-icon.png` | [ShotMap](https://github.com/ixiehao/ShotMap/blob/main/website/assets/app-icon.png) | [MIT](https://github.com/ixiehao/ShotMap/blob/main/LICENSE) |
 | `projects/lumaview-app-icon.png` | [LumaView](https://github.com/ixiehao/LumaView/blob/main/website/assets/lumaview-app-icon.png) | [MIT](https://github.com/ixiehao/LumaView/blob/main/LICENSE) |
@@ -22,3 +24,11 @@ All projects are maintained by ixiehao. Keep their respective license and attrib
 
 - `projects/yomigoyomi-reader.jpg` — [Official English reader screenshot](https://ixiehao.github.io/Yomigoyomi/assets/reader-en.jpg). The reading is 「ごん狐」 by 新美南吉, from [Aozora Bunko](https://www.aozora.gr.jp/cards/000121/files/628_14895.html). See the [project's content credits](https://github.com/ixiehao/Yomigoyomi/blob/main/docs/content.md).
 - `projects/video-locator-search.webp` — [Official English visual search screenshot](https://ixiehao.github.io/VideoLocator/assets/visual-search-en.webp), showing the app's demo library and illustrative footage.
+
+## Feature cards
+
+The project overview cards are resized exports of the official share images or published application demonstrations. Each has 600, 720 and 1200 px WebP variants.
+
+- `projects/shotmap-overview-*.webp`, `projects/nextframeplayer-overview-*.webp` and `projects/mp4flow-overview-*.webp` contain selected frames or edited application captures of *Tears of Steel* (2012), © Blender Foundation / Blender Institute, under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). The excerpts have been selected, arranged and resized for application screenshots and share cards. See the [film project](https://mango.blender.org/), [ShotMap demo credits](https://github.com/ixiehao/ShotMap/blob/main/docs/assets/README_DEMO_ASSET.md), [NextFramePlayer demo credits](https://github.com/ixiehao/NextFramePlayer/blob/main/README.md) and [MP4Flow media credits](https://github.com/ixiehao/MP4Flow/blob/main/docs/MEDIA-CREDITS.md).
+- `projects/lumaview-overview-*.webp` incorporates the open-access artwork shown in LumaView's published window captures. Artwork sources and public-domain or CC0 declarations appear in the [LumaView third-party notices](https://ixiehao.github.io/LumaView/THIRD-PARTY-NOTICES.md).
+- `projects/chengwen-overview-*.webp` uses the project's published synthetic-data demonstration. `projects/macbetter-overview-*.webp` shows the public English directory.

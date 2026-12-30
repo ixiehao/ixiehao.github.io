@@ -32,6 +32,10 @@ See each project for supported Mac models, language options, and installation in
 
 The source directory is not part of the public URL.
 
+## License
+
+The original site code and documentation are released under the [MIT License](LICENSE), also available on the [published website](https://ixiehao.github.io/LICENSE.txt). Project icons, screenshots, brand marks and third-party materials retain their existing rights and attribution. See the [project asset notes and media credits](website/assets/PROJECT-ASSETS.md) and the [Tabler Icons notice](website/assets/TABLER-ICONS-LICENSE.md).
+
 ## Local preview
 
 Run from the repository root:

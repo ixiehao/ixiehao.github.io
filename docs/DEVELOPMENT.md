@@ -20,7 +20,7 @@ The English homepage presents Mac apps, including MacBetter, and the vehicle-nam
 
 Download actions use each project's `releases/latest` URL. Website actions go to the English page where available. Keep project icons in sync with their official sites, use appropriately sized existing exports, and record sources in [project asset notes](../website/assets/PROJECT-ASSETS.md). The stylesheet query parameter is the first 12 characters of its SHA-256 digest; update the homepage and 404 page together after CSS changes.
 
-Use the approved io identity and project icons. Keep decorative branding secondary to the actual projects. Preserve asset provenance and any accompanying third-party notices; do not assume a public repository grants reuse rights. This repository currently has no root project license, so do not invent a blanket license statement.
+Use the approved io identity and project icons. Keep decorative branding secondary to the actual projects. Preserve asset provenance and any accompanying third-party notices; do not assume a public repository grants reuse rights. The original site code and documentation are released under the root [MIT License](../LICENSE), with a synchronized copy in [the public directory](../website/LICENSE.txt). Project icons, screenshots, brand marks and third-party materials retain their existing rights and attribution, with sources and credits in the [project asset notes](../website/assets/PROJECT-ASSETS.md) and the [Tabler Icons notice](../website/assets/TABLER-ICONS-LICENSE.md).
 
 ## Validation
 

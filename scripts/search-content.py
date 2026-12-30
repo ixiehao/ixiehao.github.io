@@ -252,6 +252,7 @@ def build(config, check=False):
     lines += ['', '## Optional', '', f'- [Source and project documentation]({config["source_url"]})', '']
     outputs[directory/'llms.txt'] = '\n'.join(lines)
     outputs[directory/'indexnow-key.txt'] = ownership_key(config)+'\n'
+    outputs[directory/'LICENSE.txt'] = (ROOT/'LICENSE').read_text()
     robots = directory/'robots.txt'
     outputs[robots] = robots_with_sitemaps(robots.read_text(), config['root_sitemaps'])
     for path, value in outputs.items():
