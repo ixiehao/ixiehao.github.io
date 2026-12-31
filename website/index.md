@@ -18,39 +18,39 @@ I build apps to learn songs and Japanese, find the exact frame in video, and mak
 
 Local video search
 
-##### Video Locator
+##### ClipLocate
 
-![Video Locator finds local videos by tag or scene and jumps to the matching moment.](https://ixiehao.github.io/assets/projects/video-locator-overview-600.webp)
+![ClipLocate finds local videos by tag or scene and jumps to the matching moment.](https://ixiehao.github.io/assets/projects/video-locator-overview-600.webp)
 
 Search your local video library by tag or scene description, then jump to the matching moment.
 
 macOS 14+ · Apple silicon and Intel · Visual search on Apple silicon
 
-[Download](https://github.com/ixiehao/VideoLocator/releases/latest) [Website](https://ixiehao.github.io/VideoLocator/) [Source](https://github.com/ixiehao/VideoLocator)
+[Download](https://github.com/ixiehao/ClipLocate/releases/latest) [Website](https://ixiehao.github.io/ClipLocate/) [Source](https://github.com/ixiehao/ClipLocate)
 
 Frame-accurate video player
 
-##### NextFramePlayer
+##### ClipGlance
 
-![NextFramePlayer pauses on the exact frame with a filmstrip under the timeline and a playlist sidebar.](https://ixiehao.github.io/assets/projects/nextframeplayer-overview-600.webp)
+![ClipGlance pauses on the exact frame with a filmstrip under the timeline and a playlist sidebar.](https://ixiehao.github.io/assets/projects/nextframeplayer-overview-600.webp)
 
 Find the exact frame with filmstrip previews and frame-by-frame step, or embed the same Swift player kit in your own Mac app.
 
 macOS 13+ · Apple silicon and Intel
 
-[Download](https://github.com/ixiehao/NextFramePlayer/releases/latest) [Website](https://ixiehao.github.io/NextFramePlayer/) [Source](https://github.com/ixiehao/NextFramePlayer)
+[Download](https://github.com/ixiehao/ClipGlance/releases/latest) [Website](https://ixiehao.github.io/ClipGlance/) [Source](https://github.com/ixiehao/ClipGlance)
 
 Video storyboards
 
-##### ShotMap
+##### ClipArray
 
-![ShotMap combines selected highlight frames into a contact sheet with timecodes.](https://ixiehao.github.io/assets/projects/shotmap-overview-600.webp)
+![ClipArray combines selected highlight frames into a contact sheet with timecodes.](https://ixiehao.github.io/assets/projects/shotmap-overview-600.webp)
 
 Find the right video at a glance. Choose highlight frames and save a storyboard for each clip, with optional timecodes.
 
 macOS 13+ · Apple silicon and Intel
 
-[Download](https://github.com/ixiehao/ShotMap/releases/latest) [Website](https://ixiehao.github.io/ShotMap/) [Source](https://github.com/ixiehao/ShotMap)
+[Download](https://github.com/ixiehao/ClipArray/releases/latest) [Website](https://ixiehao.github.io/ClipArray/) [Source](https://github.com/ixiehao/ClipArray)
 
 Video conversion
 

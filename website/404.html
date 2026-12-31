@@ -8,6 +8,14 @@
     <title>Not found — iXiehao</title>
     <link rel="icon" href="/assets/brand/io-favicon.png" type="image/png" />
     <link rel="stylesheet" href="/styles.css?v=1b5b76ab830b" />
+    <script>
+      const renamedProjects = { NextFramePlayer: "ClipGlance", ShotMap: "ClipArray", VideoLocator: "ClipLocate" };
+      const path = location.pathname.split("/");
+      if (Object.hasOwn(renamedProjects, path[1])) {
+        path[1] = renamedProjects[path[1]];
+        location.replace(path.join("/") + location.search + location.hash);
+      }
+    </script>
   </head>
   <body>
     <main class="not-found">

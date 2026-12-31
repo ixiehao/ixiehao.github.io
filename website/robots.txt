@@ -42,12 +42,12 @@ Sitemap: https://ixiehao.github.io/sitemap.xml
 Sitemap: https://ixiehao.github.io/MacBetter/sitemap.xml
 Sitemap: https://ixiehao.github.io/LumaView/sitemap.xml
 Sitemap: https://ixiehao.github.io/MP4Flow/sitemap.xml
-Sitemap: https://ixiehao.github.io/ShotMap/sitemap.xml
+Sitemap: https://ixiehao.github.io/ClipArray/sitemap.xml
 Sitemap: https://ixiehao.github.io/Any2WebP/sitemap.xml
 Sitemap: https://ixiehao.github.io/ezNTFS/sitemap.xml
 Sitemap: https://ixiehao.github.io/Yomigoyomi/sitemap.xml
-Sitemap: https://ixiehao.github.io/VideoLocator/sitemap.xml
+Sitemap: https://ixiehao.github.io/ClipLocate/sitemap.xml
 Sitemap: https://ixiehao.github.io/VehicleName/sitemap.xml
 Sitemap: https://ixiehao.github.io/MotorcycleName/sitemap.xml
-Sitemap: https://ixiehao.github.io/NextFramePlayer/sitemap.xml
+Sitemap: https://ixiehao.github.io/ClipGlance/sitemap.xml
 Sitemap: https://ixiehao.github.io/SingYourWayUp/sitemap.xml
